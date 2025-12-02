@@ -6,7 +6,7 @@
       <div class="logo-area">
         <div class="logo-glow"></div>
         <img src="/images/ek2.png" alt="Ekemen Reality" />
-        <p class="brand">Ekemen Reality</p>
+        <p class="brand">Ekemen Realty</p>
       </div>
 
       <!-- GOLD DIVIDER -->
@@ -19,7 +19,7 @@
 
       <!-- COPYRIGHT -->
       <p class="copy">
-        © {{ currentYear }} Ekemen Reality • Tüm Hakları Saklıdır
+        © {{ currentYear }} Ekemen Realty • Tüm Hakları Saklıdır
       </p>
     </div>
   </footer>
